@@ -349,10 +349,11 @@
 				)
 			)
 		)
-		(property "ki_locked" ""
+		(property "Manufacturer_Part_Number" "9000138668"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -691,10 +692,11 @@
 				)
 			)
 		)
-		(property "ki_locked" ""
+		(property "Manufacturer_Part_Number" "8062087715"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
